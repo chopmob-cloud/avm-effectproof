@@ -101,3 +101,11 @@ Every structural test runs against **both** chains.
 ## Licence
 
 Apache-2.0.
+
+## Related
+
+<!-- related:begin -->
+- [`avm-proofpack`](https://github.com/chopmob-cloud/avm-proofpack): portable, offline-verifiable transaction evidence in Python
+- [`avm-mesh`](https://github.com/chopmob-cloud/avm-mesh): settlement receipts argued from Algorand and Voi state proofs
+- [`avm-proofpack-ts`](https://github.com/chopmob-cloud/avm-proofpack-ts): the TypeScript port, byte-for-byte compatible on mainnet data
+<!-- related:end -->
